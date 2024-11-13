@@ -1,3 +1,3 @@
 ## Table of Contents
 
-* Config
+* [Configuration](https://github.com/iamconorwilson/email-pipeline/wiki/Home)
