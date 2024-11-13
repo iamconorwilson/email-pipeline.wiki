@@ -1,3 +1,5 @@
+# Configuration
+
 You can create an `build.config.js` file in order to set custom options for your project. Here is the most basic version of this file. Additional options can be added to further customise your project.
 
 ```js
@@ -28,7 +30,7 @@ Controls the top level directory/glob that we’ll use to look for emails to be 
 | _Default Value_ | `./src`              |
 | _Valid Options_ | Any valid directory. |
 
-#### Example
+##### Example
 
 ```js
 const options = () => {
@@ -50,7 +52,7 @@ Sets the top level directory that emails and css will be rendered to. This will 
 | _Default Value_ | `./dist`            |
 | _Valid Options_ | Any valid directory. |
 
-#### Example
+##### Example
 
 ```js
 const options = () => {
@@ -72,7 +74,7 @@ Sets the directory for looking up data.json files
 | _Default Value_ | `./src/data`         |
 | _Valid Options_ | Any valid directory. |
 
-#### Example
+##### Example
 
 ```js
 const options = () => {
@@ -94,7 +96,7 @@ An array of source and destinations for passing through files without any modifi
 | _Default Value_ | `[]`                                                           |
 | _Valid Options_ | An array of objects containing a src glob and a dest directory |
 
-#### Example
+##### Example
 
 ```js
 const options = () => {
@@ -114,7 +116,7 @@ Set the HTML renderer to be used. Options are `nunjucks`, `handlebars` or `vanil
 | _Default Value_ | `nunjucks`                              |
 | _Valid Options_ | `nunjucks`, `handlebars`, `vanillaHtml` |
 
-#### Example
+##### Example
 
 ```js
 const options = () => {
@@ -133,7 +135,7 @@ Set the CSS renderer to be used. Options are `sass` or `vanillaCss`. Defaults to
 | _Default Value_ | `sass`                 |
 | _Valid Options_ | `sass` or `vanillaCss` |
 
-#### Example
+##### Example
 
 ```js
 const options = () => {
@@ -153,7 +155,7 @@ Array of additional template directories to be accessed by nunjucks. Set in addi
 | _Default Value_ | `[]`                       |
 | _Valid Options_ | Array of valid directories |
 
-#### Example
+##### Example
 
 ```js
 const options = () => {
@@ -175,7 +177,7 @@ Array of custom filter options passed to the nunjucks render function. See [nunj
 | _Default Value_ | `[]`                                                             |
 | _Valid Options_ | An array containing functions as per the nunjucks documentation. |
 
-#### Example
+##### Example
 
 ```js
 const options = () => {
@@ -200,7 +202,7 @@ Array of custom extensions passed to the nunjucks render function. See [nunjucks
 | _Default Value_ | `[]`                                                             |
 | _Valid Options_ | An array containing functions as per the nunjucks documentation. |
 
-#### Example
+##### Example
 
 ```js
 const options = () => {
@@ -225,7 +227,7 @@ Array of global variables passed to the nunjucks render function. See [nunjucks 
 | _Default Value_ | `[]`                     |
 | _Valid Options_ | Array of key value pairs |
 
-#### Example
+##### Example
 
 ```js
 const options = () => {
@@ -250,7 +252,7 @@ Array of additional partial directories to be accessed by handlebars. Set in add
 | _Default Value_ | `[]`                        |
 | _Valid Options_ | Array of valid directories  |
 
-#### Example
+##### Example
 
 ```js
 const options = () => {
@@ -272,7 +274,7 @@ Array of additional helper directories to be accessed by handlebars. Set in addi
 | _Default Value_ | `[]`                       |
 | _Valid Options_ | Array of valid directories |
 
-#### Example
+##### Example
 
 ```js
 const options = () => {
@@ -294,7 +296,7 @@ Custom options passed to the sass render function. See [sass options](https://sa
 | _Default Value_ | `{}`                                                        |
 | _Valid Options_ | An object containing options as per the sass documentation. |
 
-#### Example
+##### Example
 
 ```js
 const options = () => {
@@ -318,7 +320,7 @@ Custom plugins passed to the PostCSS function. These will be added to the defaul
 | _Default Value_ | `[]`                                    |
 | _Valid Options_ | An array of functions passed to PostCSS |
 
-#### Example
+##### Example
 
 ```js
 const options = () => {
@@ -340,7 +342,7 @@ An object of options passed directly to the emailcomb function. See [emailcomb](
 | _Default Value_ | _see below_                           |
 | _Valid Options_ | Options object for emailcomb function |
 
-#### Example
+##### Example
 
 ```js
 const options = () => {
@@ -377,7 +379,7 @@ Port number for the development server. Defaults to `3030`. If the port is unava
 | _Default Value_ | `3030`                   |
 | _Valid Options_ | An available port number |
 
-#### Example
+##### Example
 
 ```js
 const options = () => {
@@ -399,7 +401,7 @@ Show a QR code in the terminal for the external IP. This makes it easier to conn
 | _Default Value_ | `true`          |
 | _Valid Options_ | Boolean         |
 
-#### Example
+##### Example
 
 ```js
 const options = () => {
@@ -421,7 +423,7 @@ Open the browser automatically when the server starts.
 | _Default Value_ | `false`              |
 | _Valid Options_ | Boolean              |
 
-#### Example
+##### Example
 
 ```js
 const options = () => {
@@ -443,7 +445,7 @@ An array of middleware functions passed to the Express server. See [Express](htt
 | _Default Value_ | `[]`                                |
 | _Valid Options_ | Array of valid middleware functions |
 
-#### Example
+##### Example
 
 ```js
 const options = () => {
