@@ -1,5 +1,3 @@
-# Configuration
-
 You can create an `build.config.js` file in order to set custom options for your project. Here is the most basic version of this file. Additional options can be added to further customise your project.
 
 ```js
@@ -16,7 +14,7 @@ const options = () => {
 export default options;
 ```
 
-## Configuration Options
+## Options
 
 ### Directory Structure
 
@@ -145,7 +143,9 @@ const options = () => {
 };
 ```
 
-### Nunjucks - Custom Templates (optional)
+### Nunjucks Options
+
+#### Custom Templates (optional)
 
 Array of additional template directories to be accessed by nunjucks. Set in addition to the default `./src/templates` directory.
 
@@ -167,7 +167,7 @@ const options = () => {
 };
 ```
 
-### Nunjucks - Custom Filters (optional)
+#### Custom Filters (optional)
 
 Array of custom filter options passed to the nunjucks render function. See [nunjucks custom filter](https://mozilla.github.io/nunjucks/api.html#custom-filters) documentation.
 
@@ -217,7 +217,7 @@ const options = () => {
 };
 ```
 
-### Nunjucks - Custom Globals (optional)
+#### Custom Globals (optional)
 
 Array of global variables passed to the nunjucks render function. See [nunjucks custom globals](https://mozilla.github.io/nunjucks/api.html#addglobal) documentation.
 
@@ -242,7 +242,9 @@ const options = () => {
 };
 ```
 
-### Handlebars - Custom Partials (optional)
+### Handlebars Options
+
+#### Custom Partials (optional)
 
 Array of additional partial directories to be accessed by handlebars. Set in addition to the default `./src/partials` directory.
 
@@ -264,7 +266,7 @@ const options = () => {
 };
 ```
 
-### Handlebars - Custom Helpers (optional)
+#### Custom Helpers (optional)
 
 Array of additional helper directories to be accessed by handlebars. Set in addition to the default `./src/herlpers` directory.
 
@@ -369,7 +371,9 @@ const options = () => {
 };
 ```
 
-### Server - Port (optional)
+### Server Options
+
+#### Port (optional)
 
 Port number for the development server. Defaults to `3030`. If the port is unavailable, we increment the port until a free one is found.
 
@@ -391,7 +395,7 @@ const options = () => {
 };
 ```
 
-### Server - QR Code (optional)
+#### QR Code (optional)
 
 Show a QR code in the terminal for the external IP. This makes it easier to connect and preview on a mobile device.
 
@@ -413,7 +417,7 @@ const options = () => {
 };
 ```
 
-### Server - Open in Browser (optional)
+#### Open in Browser (optional)
 
 Open the browser automatically when the server starts.
 
@@ -435,7 +439,7 @@ const options = () => {
 };
 ```
 
-### Server - Middleware (optional)
+#### Middleware (optional)
 
 An array of middleware functions passed to the Express server. See [Express](https://expressjs.com/en/guide/using-middleware.html) documentation.
 
